@@ -6,7 +6,7 @@
 
 <img alt="ChessIQ users: 250+" src="https://img.shields.io/badge/ChessIQ_users-250%2B-24292f?style=for-the-badge"> <img alt="Public projects: 40" src="https://img.shields.io/badge/Public_projects-40-24292f?style=for-the-badge"> <img alt="Internships: Ubisoft, Workleap, EY" src="https://img.shields.io/badge/Internships-Ubisoft%2C_Workleap%2C_EY-24292f?style=for-the-badge">
 
-<a href="https://www.linkedin.com/in/ryan-helou-a9bab62ba/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ryan_Helou-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/ryanhelou/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ryan_Helou-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/ryan-helou/Ryan-Helou/blob/main/Ryan-Helou-Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-1f3a5f?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
 
 </div>
 
